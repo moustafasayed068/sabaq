@@ -57,7 +57,7 @@ services:
     restart: unless-stopped
 
   redis:
-    image: redis:8.4-alpine@sha256:0a2d4efb342a6e25027bd24a24dba8cb63cf881e76f5813932657bfd811040ff
+    image: redis:8.12-alpine@sha256:5af80107c1eeecb484a2269b80a26d12bfa6521787da4663bd9f19f60a163483
     command: ["redis-server", "--appendonly", "yes"]
     volumes:
       - redis-data:/data
